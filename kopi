@@ -1,0 +1,41 @@
+/*****************************************************
+ * SIKKERHETSKOPI: TO BILDER SIDE OM SIDE (MIDDLE)  *
+ *****************************************************/
+
+/* 1. TVING BILDENE SIDE OM SIDE I MIDTEN */
+.region.middle.center .container {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 15px; /* Avstand mellom de to bildene */
+}
+
+/* 2. FJERN BEGRENSNINGER PÅ BILDE-BOKSENE */
+.region.middle.center .module.MMM-EasyPix {
+    width: auto !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* 3. STYRING AV STØRRELSE (PROSENT AV SKJERM) */
+.region.middle.center .module.MMM-EasyPix img {
+    height: auto !important;
+    max-height: 80vh !important; /* 80% av skjermhøyden - juster her for størrelse */
+    width: auto !important;
+    display: block !important;
+    border: 2px solid white; /* Hvit ramme rundt timeplanen */
+}
+
+/* 4. JUSTER KOMPLIMENTER (TOPP) */
+.region.top.center .module.compliments {
+    margin-top: -20px !important; /* Flytter teksten opp mot kanten */
+    font-size: 20px !important;    /* Gjør bokstavene litt mindre og diskrete */
+    line-height: 1.2 !important;
+}
+
+/* 5. EKSTRA LUFT MELLOM TOPP OG MIDTEN */
+.region.middle.center {
+    margin-top: 30px !important; 
+}
